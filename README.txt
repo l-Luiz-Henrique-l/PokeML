@@ -46,8 +46,8 @@ projeto/
 ### 1. Clone o repositório
 
 ```
-git clone https://github.com/seu-usuario/seu-repo.git
-cd seu-repo
+git clone https://github.com/l-Luiz-Henrique-l/PokeML.git
+cd seu-repositorio
 ```
 
 ---
